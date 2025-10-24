@@ -1,6 +1,7 @@
 #!name=Custom Direct Routing
 #!desc=指定 App 与网站固定直连，避免托管配置覆盖
-#!author=ChatGPT (GPT-5)
+#!category=Routing
+#!author=Zhangyunxie
 #!version=1.0
 
 [Rule]
