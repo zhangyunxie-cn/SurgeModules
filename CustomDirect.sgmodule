@@ -1,0 +1,15 @@
+#!name=Custom Direct Routing
+#!desc=指定 App 与网站固定直连，避免托管配置覆盖
+#!author=ChatGPT (GPT-5)
+#!version=1.0
+
+[Rule]
+# ---- App 分流 ----
+PROCESS-NAME,WeChat,DIRECT          # 微信客户端
+PROCESS-NAME,com.microsoft.Outlook,DIRECT  # Outlook App（iOS/macOS）
+
+# ---- 域名分流 ----
+DOMAIN-SUFFIX,139.com,DIRECT        # 中国移动邮箱
+DOMAIN-SUFFIX,jd.com,DIRECT         # 京东
+DOMAIN-SUFFIX,taobao.com,DIRECT     # 淘宝
+
